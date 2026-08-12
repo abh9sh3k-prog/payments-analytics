@@ -1,0 +1,11 @@
+city,city_tier,total_transactions,total_value,success_rate_pct
+Delhi,1,2421,2276035.06,96.57
+Bengaluru,1,2190,2155960.95,97.26
+Pune,2,2196,2147186.57,97.59
+Lucknow,3,2222,2095101.71,94.69
+Ahmedabad,2,1880,1928403.07,96.86
+Kolkata,2,2027,1921750.57,96.45
+Jaipur,3,1904,1819072.45,95.69
+Hyderabad,2,1748,1720883.13,97.43
+Chennai,2,1712,1718708.8,97.2
+Mumbai,1,1700,1556581.75,97.0

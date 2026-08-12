@@ -1,0 +1,11 @@
+merchant_category,total_transactions,total_value,avg_transaction_value,failure_rate_pct
+Travel,1935,5909640.98,3054.08,2.48
+Peer-to-Peer Transfer,2048,4043438.13,1974.34,2.64
+E-commerce,2018,2954479.91,1464.06,2.92
+Fuel,1988,1665785.43,837.92,3.77
+Grocery,2009,1251951.89,623.17,4.13
+Pharmacy,2031,919683.8,452.82,3.94
+Entertainment,1949,778056.99,399.21,3.8
+Food Delivery,1998,736513.58,368.63,3.85
+Recharge & Bills,1963,578627.19,294.77,2.75
+DTH/Subscription,2061,501506.16,243.33,3.25

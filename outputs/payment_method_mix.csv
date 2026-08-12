@@ -1,0 +1,6 @@
+payment_method,total_transactions,pct_of_total,failure_rate_pct
+UPI,11028,55.14,3.16
+Wallet,3046,15.23,2.89
+Debit Card,2947,14.73,3.39
+Credit Card,1966,9.83,3.15
+Net Banking,1013,5.07,7.11
